@@ -20,5 +20,11 @@ dapper.Execute(chic.GetQuery);
 
 ### Selecting for columns
 
+### OrderBy
+//Ascending:
+chic.OrderBy<DestinationModel>(o => o.ColumnName);
+
+//Descending, use optional enum
+chic.OrderBy<DestinationModel>(o => o.ColumnName, Direction.Descending);
 
 ### From Database DTO / Entities to Business / View Models.
